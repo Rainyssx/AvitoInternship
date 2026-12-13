@@ -1,0 +1,52 @@
+{
+  "experiment": "two_stage",
+  "run_name": "rubert-base-cased_argmax",
+  "params": {
+    "model": "DeepPavlov/rubert-base-cased",
+    "epochs": 3,
+    "batch": 32,
+    "lr": 2e-05,
+    "max_len": 384,
+    "mode": "argmax",
+    "threshold": 0.5
+  },
+  "dataset": {
+    "train_examples": 33159,
+    "val_rows": 3621
+  },
+  "history": [
+    {
+      "epoch": 2,
+      "loss": 0.1289010292948327,
+      "macro_f1": 0.7566095873412947,
+      "f1": {
+        "Goods": 0.8536585365853658,
+        "Transport": 0.8498168498168498,
+        "Realty": 0.762962962962963,
+        "Services": 0.56
+      }
+    },
+    {
+      "epoch": 3,
+      "loss": 0.08024606756527397,
+      "macro_f1": 0.7566062427772735,
+      "f1": {
+        "Goods": 0.8581436077057794,
+        "Transport": 0.8499630450849963,
+        "Realty": 0.7777777777777778,
+        "Services": 0.5405405405405406
+      }
+    }
+  ],
+  "best": {
+    "epoch": 2,
+    "macro_f1": 0.7566095873412947,
+    "f1": {
+      "Goods": 0.8536585365853658,
+      "Transport": 0.8498168498168498,
+      "Realty": 0.762962962962963,
+      "Services": 0.56
+    }
+  },
+  "duration_sec": 14812.2
+}

@@ -1,0 +1,10 @@
+# Требования для экспериментов (Python 3.12).
+#
+# torch с CUDA ставится отдельно, иначе на Windows встанет CPU-сборка:
+#   .venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cu128
+#
+# Затем:
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+transformers>=5.27
+accelerate>=1.16

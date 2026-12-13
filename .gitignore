@@ -1,0 +1,12 @@
+.venv/
+.dshtmp/
+.kgltmp/
+.pysite/
+__pycache__/
+*.pyc
+*.pt
+mlflow/
+mlruns/
+*.db
+.ipynb_checkpoints/
+torchinductor_User/
